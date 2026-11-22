@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.yahimaro.stocker.app",
+      "sha256_cert_fingerprints": [
+        "20:6C:6E:03:CF:B6:72:0D:F5:3E:2A:CD:E9:EB:07:E0:60:2E:E2:4D:82:21:4D:7F:FE:C6:B7:EB:48:E9:92:40"
+      ]
+    }
+  }
+]
