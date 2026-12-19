@@ -8,6 +8,7 @@
 - [Stocker Biz](https://yahimaro.com/stocker-biz/): 中小企業・店舗向けのクラウド在庫管理・発注管理システム。複数拠点/部署の在庫を一元管理し、在庫が発注点を下回ると担当者へ自動通知します。
 - [Stocker Bizの料金](https://yahimaro.com/stocker-biz/pricing.html): プランと料金体系。
 - [Stocker Biz 導入ガイド](https://yahimaro.com/stocker-biz/guide/): 導入手順とセットアップ方法。
+- [在庫管理バーコードラベルの活用方法](https://yahimaro.com/stocker-biz/barcode-label/): 棚ラベル・写真付きカードの作り方。
 - [TaskMemo](https://yahimaro.com/taskmemo/): メモとTODOをすばやく記録・整理できるアプリ。Windows・Android・iPhone対応、Google Drive同期は任意。
 
 ## Guides: 在庫管理・発注管理の基礎知識
@@ -41,9 +42,20 @@
 - [CSVインポート・エクスポート](https://yahimaro.com/features/csv-import/)
 - [権限・ユーザー管理](https://yahimaro.com/features/permissions/)
 
+## Stockerの使い方
+
+- [我が家の使い方：キッチンの引き出しからゆるく始める在庫管理](https://yahimaro.com/tips/kitchen-drawer/): Stockerの家庭での活用例。
+
 ## Equipment inspection (開発中サービスの情報発信)
 
 - [設備点検ガイド](https://yahimaro.com/inspection/): 設備点検の基礎知識、点検の種類、デジタル化に関する記事一覧。
+- [設備点検とは？種類・目的・進め方の基本](https://yahimaro.com/inspection/what-is-inspection/)
+- [日常点検・定期点検・法定点検の違い](https://yahimaro.com/inspection/inspection-types/)
+- [設備点検をデジタル化する5つのメリット](https://yahimaro.com/inspection/digital-inspection/)
+- [設備点検チェックリストの作り方](https://yahimaro.com/inspection/inspection-checklist/)
+- [設備点検マニュアルの作り方](https://yahimaro.com/inspection/inspection-manual/)
+- [工場設備の点検チェックリスト例](https://yahimaro.com/inspection/checklist-factory/)
+- [厨房機器の点検チェックリスト例](https://yahimaro.com/inspection/checklist-restaurant/)
 
 ## Optional
 
