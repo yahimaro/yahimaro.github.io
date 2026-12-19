@@ -416,7 +416,10 @@
 
     /* Products */
     .products { background: var(--paper); }
-    .products-head { max-width: 760px; margin-bottom: 72px; }
+    .products-head { max-width: 760px; margin-bottom: 54px; }
+    .audience-group + .audience-group { margin-top: 76px; }
+    .audience-heading { margin: 0 0 26px; padding: 0 0 14px; border-bottom: 1px solid var(--line); color: var(--ink-soft); font-size: clamp(1.2rem, 2.4vw, 1.65rem); font-weight: 850; }
+    .audience-heading span { display: block; margin-bottom: 5px; color: var(--muted); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; }
     .product-row {
       min-height: 620px;
       display: grid;
@@ -749,74 +752,43 @@
           <p class="section-lead">使う場所と規模に合わせた在庫管理サービスと、メモ・TODOアプリ。あわせて3つのプロダクトをご用意しています。</p>
         </div>
 
-        <article class="product-row reveal">
-          <div class="product-visual stocker">
-            <img src="/images/v1.5.0-1-2_mini.png" width="792" height="860" alt="スマートフォンで使うStockerの利用イメージ">
-          </div>
-          <div class="product-copy stocker-copy">
-            <p class="product-no">PRODUCT 01</p>
-            <p class="product-kicker orange">For personal &amp; family</p>
-            <h3 class="product-name">Stocker</h3>
-            <p class="product-tagline">買い忘れも、買いすぎも。<br>毎日のストック管理を軽やかに。</p>
-            <p class="product-desc">食品や日用品の在庫、買い物リスト、価格、賞味期限をひとつに。バーコードを読み取るだけで商品情報を自動入力できます。</p>
-            <ul class="benefits">
-              <li><span class="check">✓</span>2万点以上の商品データから自動入力</li>
-              <li><span class="check">✓</span>買い物リスト・価格比較・賞味期限通知</li>
-              <li><span class="check">✓</span>家族とストック状況を共有</li>
-            </ul>
-            <div class="product-actions">
-              <a class="button orange" href="/stocker/">Stockerを詳しく見る <span class="arrow">→</span></a>
-              <a class="button" href="https://apps.apple.com/jp/app/homestocker/id6762469486" target="_blank" rel="noopener">App Store</a>
-              <a class="button" href="https://play.google.com/store/apps/details?id=com.yahimaro.stocker.app&amp;hl=ja" target="_blank" rel="noopener">Google Play</a>
+        <div class="audience-group">
+          <h3 class="audience-heading"><span>Personal &amp; family</span>個人・家族向け</h3>
+          <article class="product-row reveal">
+            <div class="product-visual stocker"><img src="/images/v1.5.0-1-2_mini.png" width="792" height="860" alt="スマートフォンで使うStockerの利用イメージ"></div>
+            <div class="product-copy stocker-copy">
+              <p class="product-no">PRODUCT 01</p><p class="product-kicker orange">For personal &amp; family</p><h3 class="product-name">Stocker</h3>
+              <p class="product-tagline">買い忘れも、買いすぎも。<br>毎日のストック管理を軽やかに。</p>
+              <p class="product-desc">食品や日用品の在庫、買い物リスト、価格、賞味期限をひとつに。バーコードを読み取るだけで商品情報を自動入力できます。</p>
+              <ul class="benefits"><li><span class="check">✓</span>2万点以上の商品データから自動入力</li><li><span class="check">✓</span>買い物リスト・価格比較・賞味期限通知</li><li><span class="check">✓</span>家族とストック状況を共有</li></ul>
+              <div class="product-actions"><a class="button orange" href="/stocker/">Stockerの機能を見る <span class="arrow">→</span></a><a class="button" href="https://apps.apple.com/jp/app/homestocker/id6762469486" target="_blank" rel="noopener">App Store</a><a class="button" href="https://play.google.com/store/apps/details?id=com.yahimaro.stocker.app&amp;hl=ja" target="_blank" rel="noopener">Google Play</a></div>
             </div>
-          </div>
-        </article>
+          </article>
+          <article class="product-row reverse reveal">
+            <div class="product-visual" style="background: linear-gradient(145deg, #d9f2f0, #a8e0dc 55%, #d9ece9);"><img src="/images/taskmemo/screen-home.png" width="1080" height="2400" loading="lazy" decoding="async" style="width: min(52%, 260px); height: auto; position: relative; z-index: 1; border-radius: 24px; box-shadow: 0 28px 70px rgba(15, 110, 110, .22); transform: rotate(-2.2deg);" alt="TaskMemoのメモ・TODO一覧画面"></div>
+            <div class="product-copy">
+              <p class="product-no">PRODUCT 02</p><p class="product-kicker" style="color: #0f6e6e;">For notes &amp; todos</p><h3 class="product-name">TaskMemo</h3>
+              <p class="product-tagline">メモとTODOを、<br>すばやく記録・整理。</p>
+              <p class="product-desc">仕事や日々の作業で思いついたことをすぐに書き留め、分類・優先度・期限で整理できるアプリです。データは端末内に保存するローカル優先で、Google Drive同期は任意で使えます。</p>
+              <ul class="benefits"><li><span class="check">✓</span>メモとTODOをその場で作成・編集</li><li><span class="check">✓</span>分類・優先度・期限で整理</li><li><span class="check">✓</span>Windows・Android・iPhoneに対応</li></ul>
+              <div class="product-actions"><a class="button" href="/taskmemo/" style="color:#fff;background:#1c9a9a;border-color:#1c9a9a;">TaskMemoの機能を見る <span class="arrow">→</span></a><a class="button" href="https://apps.apple.com/jp/app/taskmemo/id6815687286" target="_blank" rel="noopener">App Store</a><a class="button" href="https://play.google.com/store/apps/details?id=com.yahimaro.taskmemo.app&amp;hl=ja" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </article>
+        </div>
 
-        <article class="product-row reverse reveal">
-          <div class="product-visual biz">
-            <img src="/images/stockerbiz.webp" width="1197" height="702" decoding="async" style="height:auto" alt="Stocker Bizの優先対応を表示したダッシュボード">
-          </div>
-          <div class="product-copy">
-            <p class="product-no">PRODUCT 02</p>
-            <p class="product-kicker blue">For business &amp; team</p>
-            <h3 class="product-name">Stocker Biz</h3>
-            <p class="product-tagline">在庫不足を見逃さない。<br>発注までつながるチーム管理。</p>
-            <p class="product-desc">中小企業や店舗向けのクラウド在庫管理。複数拠点・部署の在庫を見える化し、在庫不足の検知から発注担当者への依頼までつなげます。</p>
-            <ul class="benefits">
-              <li><span class="check">✓</span>在庫不足をダッシュボードで優先表示</li>
-              <li><span class="check">✓</span>発注依頼フロー・権限管理・通知</li>
-              <li><span class="check">✓</span>CSV移行とバーコードラベルに対応</li>
-            </ul>
-            <div class="product-actions">
-              <a class="button dark" href="https://stockerbiz.yahimaro.com/demo/start" target="_blank" rel="noopener">登録不要でデモを試す <span class="arrow">→</span></a>
-              <a class="button" href="/stocker-biz/">詳しく見る</a>
-              <p class="micro-note">クレジットカード不要・その場でデモ環境に入れます</p>
+        <div class="audience-group">
+          <h3 class="audience-heading"><span>Business &amp; team</span>法人・店舗・チーム向け</h3>
+          <article class="product-row reveal">
+            <div class="product-visual biz"><img src="/images/stockerbiz.webp" width="1197" height="702" decoding="async" style="height:auto" alt="Stocker Bizの優先対応を表示したダッシュボード"></div>
+            <div class="product-copy">
+              <p class="product-no">PRODUCT 03</p><p class="product-kicker blue">For business &amp; team</p><h3 class="product-name">Stocker Biz</h3>
+              <p class="product-tagline">在庫不足を見逃さない。<br>発注までつながるチーム管理。</p>
+              <p class="product-desc">中小企業や店舗向けのクラウド在庫管理。複数拠点・部署の在庫を見える化し、在庫不足の検知から発注担当者への依頼までつなげます。</p>
+              <ul class="benefits"><li><span class="check">✓</span>在庫不足をダッシュボードで優先表示</li><li><span class="check">✓</span>発注依頼フロー・権限管理・通知</li><li><span class="check">✓</span>CSV移行とバーコードラベルに対応</li></ul>
+              <div class="product-actions"><a class="button dark" href="https://stockerbiz.yahimaro.com/demo/start" target="_blank" rel="noopener">登録不要でデモを試す <span class="arrow">→</span></a><a class="button" href="/stocker-biz/">Stocker Bizの機能を見る</a><p class="micro-note">クレジットカード不要・その場でデモ環境に入れます</p></div>
             </div>
-          </div>
-        </article>
-
-        <article class="product-row reveal">
-          <div class="product-visual" style="background: linear-gradient(145deg, #d9f2f0, #a8e0dc 55%, #d9ece9);">
-            <img src="/images/taskmemo/screen-home.png" width="1080" height="2400" loading="lazy" decoding="async" style="width: min(52%, 260px); height: auto; position: relative; z-index: 1; border-radius: 24px; box-shadow: 0 28px 70px rgba(15, 110, 110, .22); transform: rotate(-2.2deg);" alt="TaskMemoのメモ・TODO一覧画面">
-          </div>
-          <div class="product-copy">
-            <p class="product-no">PRODUCT 03</p>
-            <p class="product-kicker" style="color: #0f6e6e;">For notes &amp; todos</p>
-            <h3 class="product-name">TaskMemo</h3>
-            <p class="product-tagline">メモとTODOを、<br>すばやく記録・整理。</p>
-            <p class="product-desc">仕事や日々の作業で思いついたことをすぐに書き留め、分類・優先度・期限で整理できるアプリです。データは端末内に保存するローカル優先で、Google Drive同期は任意で使えます。</p>
-            <ul class="benefits">
-              <li><span class="check">✓</span>メモとTODOをその場で作成・編集（タイトル対応）</li>
-              <li><span class="check">✓</span>分類・優先度（高・中・低）・期限で整理</li>
-              <li><span class="check">✓</span>Windows・Android・iPhoneに対応</li>
-            </ul>
-            <div class="product-actions">
-              <a class="button" href="/taskmemo/" style="color:#fff;background:#1c9a9a;border-color:#1c9a9a;">TaskMemoを詳しく見る <span class="arrow">→</span></a>
-              <a class="button" href="https://apps.apple.com/jp/app/taskmemo/id6815687286" target="_blank" rel="noopener">App Store</a>
-              <a class="button" href="https://play.google.com/store/apps/details?id=com.yahimaro.taskmemo.app&amp;hl=ja" target="_blank" rel="noopener">Google Play</a>
-            </div>
-          </div>
-        </article>
+          </article>
+        </div>
       </div>
     </section>
 

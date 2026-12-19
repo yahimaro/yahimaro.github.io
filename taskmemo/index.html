@@ -56,6 +56,15 @@
     .platforms { color: var(--muted); font-size: 14px; }
     .links { display: flex; flex-wrap: wrap; gap: 10px 20px; }
     .store-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .hero-download { margin: 22px 0 0; }
+    .feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+    .feature-card { min-height: 120px; margin: 0; padding: 18px; border: 1px solid var(--border); border-radius: 12px; background: #f8fbfb; }
+    .feature-card h3 { margin: 0 0 7px; color: var(--dark); font-size: 16px; }
+    .feature-card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .platform-block { margin-top: 18px; padding: 16px; border-radius: 10px; background: #eef8f7; }
+    .platform-block h3 { margin: 0 0 6px; font-size: 16px; color: var(--dark); }
+    .platform-block p { margin: 0; }
+    @media (max-width: 520px) { .feature-grid { grid-template-columns: 1fr; } }
     .store-btn { display: inline-flex; align-items: center; gap: 8px; background: #111; color: #fff; text-decoration: none; border-radius: 12px; padding: 12px 22px; font-size: 15px; font-weight: 700; }
     .store-btn:hover { opacity: .85; }
     .store-btn small { display: block; font-size: 11px; font-weight: 400; opacity: .8; line-height: 1.2; }
@@ -93,30 +102,24 @@
       <p class="eyebrow">Yahimaro Apps</p>
       <h1>メモとTODOを、<br>すばやく記録・整理。</h1>
       <p>TaskMemoは、仕事や日々の作業で思いついたことをすぐに書き留め、あとから見返しやすく整理できるアプリです。</p>
+      <div class="store-buttons hero-download" aria-label="TaskMemoのダウンロード先">
+        <a class="store-btn" href="https://apps.microsoft.com/detail/9NDNF4VHVZVZ" target="_blank" rel="noopener"><span><small>Windows</small>Microsoft Store</span></a>
+        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.yahimaro.taskmemo.app&amp;hl=ja" target="_blank" rel="noopener"><span><small>Android</small>Google Play</span></a>
+        <a class="store-btn" href="https://apps.apple.com/jp/app/taskmemo/id6815687286" target="_blank" rel="noopener"><span><small>iPhone</small>App Store</span></a>
+      </div>
     </div>
   </header>
 
   <main id="main" class="container">
-    <section>
-      <h2>必要なことを、すぐ記録</h2>
-      <ul>
-        <li>メモとTODOをその場で作成・編集</li>
-        <li>分類、優先度、期限で整理</li>
-        <li>完了した項目や削除済みの項目も管理</li>
-        <li>日本語とEnglishに対応</li>
-      </ul>
-      <p class="platforms">Windows・Android・iPhoneで利用できます。</p>
-    </section>
-
-    <section>
-      <h2>ダウンロード</h2>
-      <p>基本機能は無料です。iPhone・Androidは各ストアから、Windows版はMicrosoft Storeから入手できます。</p>
-      <div class="store-buttons">
-        <a class="store-btn" href="https://apps.apple.com/jp/app/taskmemo/id6815687286" target="_blank" rel="noopener"><span><small>Download on the</small>App Store</span></a>
-        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.yahimaro.taskmemo.app&amp;hl=ja" target="_blank" rel="noopener"><span><small>GET IT ON</small>Google Play</span></a>
-        <a class="store-btn" href="https://apps.microsoft.com/detail/9NDNF4VHVZVZ" target="_blank" rel="noopener"><span><small>Get it from</small>Microsoft Store</span></a>
+    <section aria-labelledby="features-title">
+      <h2 id="features-title">TaskMemoの主な機能</h2>
+      <div class="feature-grid">
+        <article class="feature-card"><h3>思いついたらすぐ記録</h3><p>メモとTODOをその場で作成・編集できます。</p></article>
+        <article class="feature-card"><h3>分類・優先度・期限</h3><p>分類、優先度、期限を使って項目を整理できます。</p></article>
+        <article class="feature-card"><h3>完了・削除した項目も管理</h3><p>完了した項目や削除済みの項目を管理できます。</p></article>
+        <article class="feature-card"><h3>日本語・English</h3><p>日本語と英語に対応しています。</p></article>
       </div>
-      <p class="platforms" style="margin-top:12px;">Windows版はMicrosoft Storeから入手できます。</p>
+      <div class="platform-block"><h3>対応OS・入手先</h3><p>Windows（Microsoft Store）・Android（Google Play）・iPhone（App Store）に対応。基本機能は無料です。</p></div>
     </section>
 
     <section>

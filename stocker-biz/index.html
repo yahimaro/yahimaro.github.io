@@ -186,6 +186,14 @@
     .process-card:not(:last-child)::after{content:"→";position:absolute;right:-32px;top:50%;z-index:3;width:40px;height:32px;display:grid;place-items:center;color:rgba(8,191,193,.72);font-size:1.35rem;font-weight:500;line-height:1;transform:translateY(-50%)}
     .process-no{color:var(--cyan);font-size:.66rem;font-weight:850;letter-spacing:.12em}.process-card h3{margin:55px 0 0;font-size:.95rem}.process-card p{margin:11px 0 0;color:#91a6bd;font-size:.8rem}
 
+    .hero-benefits{padding:0 0 42px;background:var(--paper)}
+    .hero-benefit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .hero-benefit{display:flex;gap:14px;align-items:flex-start;padding:20px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--shadow-sm)}
+    .hero-benefit-icon{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:13px;color:var(--blue);background:var(--paper-blue);font-size:1.15rem;font-weight:900}
+    .hero-benefit h2{margin:0;color:var(--ink);font-size:1rem}
+    .hero-benefit p{margin:5px 0 0;color:var(--muted);font-size:.82rem;line-height:1.65}
+    @media(max-width:720px){.hero-benefit-grid{grid-template-columns:1fr}}
+
     /* features */
     .features{background:var(--paper)}
     .feature{min-height:550px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:70px}
@@ -298,6 +306,14 @@
             <div class="flow"><div class="flow-step">在庫を更新</div><div class="flow-step">不足を検知</div><div class="flow-step">発注を依頼</div><div class="flow-step">発注対応</div></div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="hero-benefits" aria-label="Stocker Bizの主な機能">
+      <div class="wrap hero-benefit-grid">
+        <article class="hero-benefit"><span class="hero-benefit-icon" aria-hidden="true">▤</span><div><h2>在庫状況を確認</h2><p>拠点・部署ごとの在庫をダッシュボードで確認できます。</p></div></article>
+        <article class="hero-benefit"><span class="hero-benefit-icon" aria-hidden="true">⌕</span><div><h2>不足を検知</h2><p>発注点を下回った品目を表示し、担当者へ通知します。</p></div></article>
+        <article class="hero-benefit"><span class="hero-benefit-icon" aria-hidden="true">↗</span><div><h2>発注につなぐ</h2><p>不足品目から発注依頼を作成し、対応状況を共有できます。</p></div></article>
       </div>
     </section>
 

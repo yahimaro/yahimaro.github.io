@@ -381,6 +381,14 @@
       letter-spacing: 0.03em;
     }
 
+    .pricing-actions { padding: 24px 20px 0; background: var(--surface); text-align: center; }
+    .pricing-actions-inner { max-width: 1080px; margin: 0 auto; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+    .pricing-actions .btn { min-height: 48px; }
+    .pricing-actions .btn-ghost { color: var(--primary); background: #fff; border: 1px solid var(--border); }
+    .pricing-actions .btn-ghost:hover { background: #f1f6fc; }
+    .billing-note { padding: 11px 13px; border-radius: 9px; background: rgba(29,111,206,.07); color: var(--muted); font-size: .76rem; line-height: 1.65; }
+    .plan-card.featured .billing-note { color: rgba(255,255,255,.78); background: rgba(255,255,255,.09); }
+
     /* ── PLANS ── */
     .plans {
       background: var(--surface);
@@ -891,6 +899,13 @@
     </p>
   </header>
 
+  <section class="pricing-actions" aria-label="無料トライアルとデモ">
+    <div class="pricing-actions-inner">
+      <a class="btn btn-primary" href="https://stockerbiz.yahimaro.com/signup/start" target="_blank" rel="noopener">30日間の無料トライアルを始める</a>
+      <a class="btn btn-ghost" href="https://stockerbiz.yahimaro.com/demo/start" target="_blank" rel="noopener">登録不要のデモを試す</a>
+    </div>
+  </section>
+
   <!-- PLANS -->
   <section class="plans">
     <div class="section-inner">
@@ -920,6 +935,7 @@
             <li><span class="plan-check">✓</span> 操作履歴 90 日保存</li>
           </ul>
           <p class="plan-note">小規模事業所向け</p>
+          <p class="billing-note">30日間無料・カード登録不要。継続する場合のみ支払い手続きが必要です。</p>
         </div>
 
         <!-- Standard (featured) -->
@@ -940,6 +956,7 @@
             <li><span class="plan-check">✓</span> 操作履歴 1 年保存</li>
           </ul>
           <p class="plan-note">中小企業の標準的な運用に</p>
+          <p class="billing-note">30日間無料・カード登録不要。継続する場合のみ支払い手続きが必要です。</p>
         </div>
 
         <!-- Business -->
@@ -957,6 +974,7 @@
             <li><span class="plan-check">✓</span> 操作履歴 3 年保存</li>
           </ul>
           <p class="plan-note">複数拠点・大規模運用向け</p>
+          <p class="billing-note">30日間無料・カード登録不要。継続する場合のみ支払い手続きが必要です。</p>
         </div>
 
       </div>
