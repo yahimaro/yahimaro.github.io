@@ -532,6 +532,7 @@
         grid-template-columns: 1fr;
       }
     }
+    .plan-mobile-summary { display: none; }
 
     /* ── COMPARE TABLE ── */
     .compare {
@@ -601,6 +602,24 @@
 
     .col-featured {
       background: rgba(29, 111, 206, 0.06);
+    }
+    .compare-disclosure summary { display: none; }
+    .compare-content { display: block; }
+    @media (max-width: 640px) {
+      .page-head p { width: 100%; }
+      .section-inner { width: 100%; min-width: 0; }
+      .pricing-actions-inner { width: 100%; }
+      .pricing-actions .btn { width: 100%; }
+      .plan-grid { width: 100%; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+      .plan-card { padding: 24px 20px; }
+      .plan-mobile-summary { display: block; margin: 0 0 16px; color: var(--text); font-size: .92rem; line-height: 1.8; }
+      .plan-card.featured .plan-mobile-summary { color: rgba(255, 255, 255, .88); }
+      .plan-features, .plan-card .plan-note, .plan-card .billing-note { display: none; }
+      .compare-disclosure summary { min-height: 48px; padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; color: var(--primary); background: var(--surface); font-size: 1rem; font-weight: 800; cursor: pointer; list-style: none; }
+      .compare-disclosure summary::-webkit-details-marker { display: none; }
+      .compare-content { display: none; }
+      .compare-disclosure[open] .compare-content { display: block; }
+      .compare-wrap { margin-top: 0; border-radius: 0 0 14px 14px; }
     }
 
     /* ── ADDON ── */
@@ -923,6 +942,7 @@
           <div class="plan-price">980 <small>円</small></div>
           <div class="plan-period">/ 月（税別）</div>
           <hr class="plan-divider">
+          <p class="plan-mobile-summary">拠点 1・部署 3<br>管理品目 100 点・ユーザー 10 名<br>操作履歴 90 日保存</p>
           <ul class="plan-features">
             <li><span class="plan-check">✓</span> 拠点 1、部署 3</li>
             <li><span class="plan-check">✓</span> 保管場所 無制限</li>
@@ -945,6 +965,7 @@
           <div class="plan-price">3,980 <small>円</small></div>
           <div class="plan-period">/ 月（税別）</div>
           <hr class="plan-divider">
+          <p class="plan-mobile-summary">拠点 3・部署 10<br>管理品目 1,000 点・ユーザー 40 名<br>操作履歴 1 年保存</p>
           <ul class="plan-features">
             <li><span class="plan-check">✓</span> 拠点 3、部署 10</li>
             <li><span class="plan-check">✓</span> 保管場所 無制限</li>
@@ -965,6 +986,7 @@
           <div class="plan-price">9,800 <small>円</small></div>
           <div class="plan-period">/ 月（税別）</div>
           <hr class="plan-divider">
+          <p class="plan-mobile-summary">拠点 10・部署 50<br>管理品目 5,000 点・ユーザー 100 名<br>操作履歴 3 年保存</p>
           <ul class="plan-features">
             <li><span class="plan-check">✓</span> 拠点 10、部署 50</li>
             <li><span class="plan-check">✓</span> 保管場所 無制限</li>
@@ -990,6 +1012,9 @@
         <p class="section-label">プラン比較</p>
         <h2 class="section-title">プランごとの上限・機能</h2>
       </div>
+      <details class="compare-disclosure">
+        <summary>全項目を比較</summary>
+        <div class="compare-content">
       <div class="compare-wrap" tabindex="0" aria-label="横スクロールできる料金比較表">
         <table class="compare-table">
           <thead>
@@ -1070,6 +1095,8 @@
           </tbody>
         </table>
       </div>
+        </div>
+      </details>
       <p class="plans-footer">✓＝対応、—＝非対応。表示価格は税別です。</p>
     </div>
   </section>
