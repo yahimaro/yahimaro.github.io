@@ -717,7 +717,7 @@
         var storeButton = document.getElementById('invite-open-store');
         var customSchemeUrl = 'stocker://invite/' + encodeURIComponent(token);
 
-        if (panel) panel.classList.add('active');
+        if (panel) { panel.hidden = false; panel.classList.add('active'); }
         if (openButton) {
           openButton.href = customSchemeUrl;
           openButton.addEventListener('click', function (event) {
@@ -758,7 +758,7 @@
   <main id="main">
 
   <!-- INVITE FALLBACK -->
-  <section class="invite-panel" id="invite-panel">
+  <section class="invite-panel" id="invite-panel" hidden>
     <div class="invite-card">
       <h2>Stocker の家族グループに招待されています</h2>
       <p>アプリが自動で開かない場合は、下のボタンから参加画面を開いてください。</p>

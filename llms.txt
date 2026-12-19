@@ -1,6 +1,6 @@
 # Yahimaro Apps
 
-> Yahimaro Apps は、個人・家庭向けの在庫管理アプリ「Stocker」と、中小企業・店舗向けのクラウド在庫管理システム「Stocker Biz」を開発しています。バーコードでの在庫更新、発注点を下回った際の自動通知、発注状況の共有など、現場の「切らす」「発注忘れ」「二重発注」を仕組みで防ぐ機能を提供します。
+> Yahimaro Apps は、個人・家庭向けの在庫管理アプリ「Stocker」と、中小企業・店舗向けのクラウド在庫管理システム「Stocker Biz」、メモ・TODOアプリ「TaskMemo」を開発しています。Stocker Biz は Web ブラウザ専用サービスです（専用モバイルアプリはありません）。バーコードでの在庫更新、発注点を下回った際の自動通知、発注状況の共有など、現場の「切らす」「発注忘れ」「二重発注」を仕組みで防ぐ機能を提供します。
 
 ## Products
 
@@ -8,6 +8,7 @@
 - [Stocker Biz](https://yahimaro.com/stocker-biz/): 中小企業・店舗向けのクラウド在庫管理・発注管理システム。複数拠点/部署の在庫を一元管理し、在庫が発注点を下回ると担当者へ自動通知します。
 - [Stocker Bizの料金](https://yahimaro.com/stocker-biz/pricing.html): プランと料金体系。
 - [Stocker Biz 導入ガイド](https://yahimaro.com/stocker-biz/guide/): 導入手順とセットアップ方法。
+- [TaskMemo](https://yahimaro.com/taskmemo/): メモとTODOをすばやく記録・整理できるアプリ。Windows・Android・iPhone対応、Google Drive同期は任意。
 
 ## Guides: 在庫管理・発注管理の基礎知識
 

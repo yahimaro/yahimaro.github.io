@@ -55,12 +55,35 @@
     .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; opacity: .95; }
     .platforms { color: var(--muted); font-size: 14px; }
     .links { display: flex; flex-wrap: wrap; gap: 10px 20px; }
+    .store-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .store-btn { display: inline-flex; align-items: center; gap: 8px; background: #111; color: #fff; text-decoration: none; border-radius: 12px; padding: 12px 22px; font-size: 15px; font-weight: 700; }
+    .store-btn:hover { opacity: .85; }
+    .store-btn small { display: block; font-size: 11px; font-weight: 400; opacity: .8; line-height: 1.2; }
+    .shots { display: flex; gap: 16px; overflow-x: auto; padding-bottom: 8px; }
+    .shots figure { margin: 0; flex: 0 0 auto; text-align: center; }
+    .shots img { width: 200px; height: auto; border-radius: 16px; border: 1px solid var(--border); box-shadow: 0 8px 24px rgba(15,110,110,.12); }
+    .shots figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+    .back-top { font-size: 14px; }
     footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 28px; }
     @media (max-width: 520px) {
       header { padding: 36px 16px; }
       section { padding: 20px; }
     }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TaskMemo",
+    "applicationCategory": "ProductivityApplication",
+    "operatingSystem": "Windows, Android, iOS",
+    "description": "メモとTODOをすばやく記録・整理できる、ローカル優先のメモ・TODOアプリ。Google Drive同期は任意で利用できます。",
+    "url": "https://yahimaro.com/taskmemo/",
+    "downloadUrl": "https://apps.apple.com/jp/app/taskmemo/id6815687286",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+    "publisher": { "@type": "Organization", "name": "Yahimaro Apps", "url": "https://yahimaro.com/" }
+  }
+  </script>
   <link rel="stylesheet" href="/accessibility.css">
 </head>
 <body>
@@ -83,6 +106,25 @@
         <li>日本語とEnglishに対応</li>
       </ul>
       <p class="platforms">Windows・Android・iPhoneで利用できます。</p>
+    </section>
+
+    <section>
+      <h2>ダウンロード</h2>
+      <p>基本機能は無料です。iPhone・Androidは各ストアから、Windows版はMicrosoft Storeから入手できます。</p>
+      <div class="store-buttons">
+        <a class="store-btn" href="https://apps.apple.com/jp/app/taskmemo/id6815687286" target="_blank" rel="noopener"><span><small>Download on the</small>App Store</span></a>
+        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.yahimaro.taskmemo.app&amp;hl=ja" target="_blank" rel="noopener"><span><small>GET IT ON</small>Google Play</span></a>
+      </div>
+      <p class="platforms" style="margin-top:12px;">Windows版は Microsoft Store で「TaskMemo」を検索して入手できます。</p>
+    </section>
+
+    <section>
+      <h2>画面イメージ</h2>
+      <div class="shots">
+        <figure><img src="/images/taskmemo/screen-home.png" width="1080" height="2400" loading="lazy" alt="TaskMemoのメモ・TODO一覧画面"><figcaption>メモ・TODO一覧</figcaption></figure>
+        <figure><img src="/images/taskmemo/screen-todo.png" width="1080" height="2400" loading="lazy" alt="TaskMemoのTODO絞り込み画面"><figcaption>TODOの絞り込み</figcaption></figure>
+        <figure><img src="/images/taskmemo/screen-editor.png" width="1080" height="2400" loading="lazy" alt="TaskMemoのメモ作成画面"><figcaption>メモの作成</figcaption></figure>
+      </div>
     </section>
 
     <section>
@@ -109,6 +151,7 @@
     </section>
   </main>
 
+  <p class="container back-top" style="text-align:center; margin-bottom:16px;"><a href="/">← Yahimaro Apps トップへ（Stocker / Stocker Biz も見る）</a></p>
   <footer class="container">&copy; 2026 Yahimaro Apps. All rights reserved.</footer>
 </body>
 </html>
