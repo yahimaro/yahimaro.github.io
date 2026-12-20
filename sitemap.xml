@@ -290,9 +290,15 @@
   </url>
   <url>
     <loc>https://yahimaro.com/taskmemo/support.html</loc>
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://yahimaro.com/taskmemo/tokushoho.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://yahimaro.com/stocker-biz/terms.html</loc>
