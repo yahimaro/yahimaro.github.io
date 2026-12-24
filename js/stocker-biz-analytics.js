@@ -72,15 +72,16 @@
     } else if (href.includes("/stocker-biz/pricing.html") || /pricing\.html(?:[?#]|$)/.test(href)) {
       sendEvent("pricing_click", params);
     } else if (
-      href.includes("apps.apple.com/jp/app/id6782330516") ||
-      href.includes("com.yahimaro.stockerbiz.app")
-    ) {
-      sendEvent("app_store_click", { ...params, product: "stocker_biz" });
-    } else if (
       href.includes("apps.apple.com/jp/app/homestocker/id6762469486") ||
       href.includes("com.yahimaro.stocker.app")
     ) {
       sendEvent("app_store_click", { ...params, product: "stocker" });
+    } else if (href.includes("apps.apple.com/jp/app/taskmemo/id6815687286")) {
+      sendEvent("app_store_click", { ...params, product: "taskmemo", store: "app_store" });
+    } else if (href.includes("com.yahimaro.taskmemo.app")) {
+      sendEvent("app_store_click", { ...params, product: "taskmemo", store: "google_play" });
+    } else if (href.includes("apps.microsoft.com/detail/9NDNF4VHVZVZ")) {
+      sendEvent("app_store_click", { ...params, product: "taskmemo", store: "microsoft_store" });
     }
   }
 
