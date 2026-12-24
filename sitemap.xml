@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://yahimaro.com/stocker-biz/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -23,6 +23,12 @@
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yahimaro.com/stocker-biz/overview.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://yahimaro.com/stocker-biz/guide/</loc>
@@ -278,13 +284,13 @@
   </url>
   <url>
     <loc>https://yahimaro.com/taskmemo/privacy.html</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://yahimaro.com/taskmemo/terms.html</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -296,7 +302,7 @@
   </url>
   <url>
     <loc>https://yahimaro.com/taskmemo/tokushoho.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
