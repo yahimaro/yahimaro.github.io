@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <title>TaskMemo — AI連携（TaskMemo 2.0.0〜）</title>
+  <meta name="description" content="TaskMemo 2.0.0 で追加されたAI連携の解説ページです。ご自身のGoogle Drive経由で、AIアシスタントとメモ・TODOをやり取りできます。設定で有効にした場合のみ動作します。">
+  <link rel="canonical" href="https://yahimaro.com/taskmemo/ai-link.html">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XY0Q5ZJVQ3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XY0Q5ZJVQ3');
+  </script>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaskMemo">
+  <meta property="og:title" content="TaskMemo — AI連携（TaskMemo 2.0.0〜）">
+  <meta property="og:description" content="TaskMemo 2.0.0 のAI連携の解説。Google Drive経由で、設定で有効にした場合のみ動作します。">
+  <meta property="og:url" content="https://yahimaro.com/taskmemo/ai-link.html">
+  <style>
+    :root {
+      --primary: #1c9a9a;
+      --dark: #0f6e6e;
+      --bg: #fffbf6;
+      --muted: #5e6b6b;
+      --border: #d9ece9;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: #1a1a1a;
+      line-height: 1.8;
+      padding: 0 16px 64px;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 48px 16px;
+      margin: 0 -16px 32px;
+    }
+    header h1 { font-size: clamp(28px, 6vw, 40px); line-height: 1.3; }
+    .container { max-width: 760px; margin: 0 auto; }
+    .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; opacity: .95; }
+    section {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 20px; color: var(--dark); margin-bottom: 12px; }
+    p { margin-bottom: 10px; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--dark); }
+    code { font-size: 0.92em; background: #eef8f7; padding: 1px 4px; border-radius: 4px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px 20px; }
+    .back-top { font-size: 14px; }
+    footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 28px; }
+    @media (max-width: 520px) {
+      header { padding: 36px 16px; }
+      section { padding: 20px; }
+    }
+  </style>
+  <link rel="stylesheet" href="/accessibility.css">
+  <script defer src="/js/stocker-biz-analytics.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header>
+    <div class="container">
+      <p class="eyebrow">Yahimaro Apps</p>
+      <h1>TaskMemo のAI連携</h1>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section aria-labelledby="ai-intro-title">
+      <h2 id="ai-intro-title">AI連携について</h2>
+      <p>TaskMemo 2.0.0 で追加された AI連携は、ユーザー自身の Google Drive を介してメモ・TODO を AI アシスタントとやり取りするための機能です。</p>
+      <p>アプリが内容を AI サービスへ直接送信することはなく、設定から有効にした場合のみ、アプリ作成ファイル限定の権限（<code>drive.file</code>）でマイドライブ内の専用ファイルを使用します。</p>
+      <p>このページでは、AI連携の仕組みや、対応が確認されている AI アシスタント（Muse、ChatGPT、Claude）についてご案内します。</p>
+    </section>
+
+    <section aria-labelledby="ai-overview-title">
+      <h2 id="ai-overview-title">AI連携の概要（TaskMemo 2.0.0〜）</h2>
+      <p>TaskMemo 2.0.0 で追加された、Google Drive 経由で AI アシスタントとメモや TODO をやり取りできる機能です（3ストアすべてで配布中）。</p>
+      <p>TaskMemo 本体はローカル優先（端末内保存）で動作し、Google Drive 同期は任意です。AI連携も、設定から明示的に有効にした場合のみ動きます。</p>
+      <p>アプリがメモの内容を AI サービスへ直接送信することはなく、AI アシスタントが読むのは、ユーザーがその AI に Drive のファイルを読むよう指示した場合に限られます。</p>
+      <p>有効にしない場合は専用ファイルの作成も追加の権限要求も行われません。</p>
+      <ul>
+        <li><strong>ご自身の Google Drive に専用ファイルを配置</strong>：マイドライブ内の <code>TaskMemo</code> フォルダに、メモ・TODO のスナップショット（<code>taskmemo-memos.json</code>）と、AI からの操作指示を受け取るファイル（<code>taskmemo-inbox.json</code>）が置かれます。</li>
+        <li><strong>最小限のアクセス権限</strong>：Google Drive の権限は <code>drive.file</code>（アプリが作成したファイルのみ）を使用するため、他の Drive ファイルにはアクセスできません。</li>
+        <li><strong>確認済みの AI アシスタント</strong>：Muse、ChatGPT、Claude での対応が確認されています。</li>
+        <li><strong>オプトイン方式の設計</strong>：必要なときだけ設定から有効化でき、無効のまま使えば通常のローカル優先アプリとして利用できます。</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="ai-links-title">
+      <h2 id="ai-links-title">関連ページ</h2>
+      <div class="links">
+        <a href="/taskmemo/privacy.html#ai-integration">プライバシーポリシー（AI連携の節）</a>
+        <a href="/taskmemo/">TaskMemo 製品ページ</a>
+      </div>
+    </section>
+
+    <p class="back-top" style="text-align:center; margin-bottom:16px;"><a href="/taskmemo/">← TaskMemo に戻る</a></p>
+  </main>
+
+  <footer class="container">&copy; 2026 Yahimaro Apps. All rights reserved.</footer>
+</body>
+</html>

@@ -9,7 +9,7 @@
 - [Stocker Bizの料金](https://yahimaro.com/stocker-biz/pricing.html): プランと料金体系。
 - [Stocker Biz 導入ガイド](https://yahimaro.com/stocker-biz/guide/): 導入手順とセットアップ方法。
 - [在庫管理バーコードラベルの活用方法](https://yahimaro.com/stocker-biz/barcode-label/): 棚ラベル・写真付きカードの作り方。
-- [TaskMemo](https://yahimaro.com/taskmemo/): メモとTODOをすばやく記録・整理できるアプリ。Windows・Android・iPhone対応、Google Drive同期は任意。
+- [TaskMemo](https://yahimaro.com/taskmemo/): メモとTODOをすばやく記録・整理できるアプリ。Windows・Android・iPhone対応、Google Drive同期は任意。AI連携（2.0.0、Google Drive 経由、オプトイン）に対応。
 
 ## Guides: 在庫管理・発注管理の基礎知識
 
