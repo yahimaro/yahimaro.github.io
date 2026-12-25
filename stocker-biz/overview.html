@@ -65,6 +65,11 @@
       line-height: 1.7;
     }
 
+    /* アンカー移動時に見出しが sticky ナビに隠れないようにする */
+    section[id] {
+      scroll-margin-top: 90px;
+    }
+
     /* ── NAV ── */
     nav {
       position: sticky;

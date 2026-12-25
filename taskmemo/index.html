@@ -151,7 +151,7 @@
       <p>TaskMemo 2.0.0 で追加された、Google Drive 経由で AI アシスタントとメモや TODO をやり取りできる機能です（3ストアすべてで配布中）。</p>
       <p>TaskMemo 本体はローカル優先（端末内保存）で動作し、Google Drive 同期は任意です。AI連携も、設定から明示的に有効にした場合のみ動きます。</p>
       <p>アプリがメモの内容を AI サービスへ直接送信することはなく、AI アシスタントが読むのは、ユーザーがその AI に Drive のファイルを読むよう指示した場合に限られます。</p>
-      <p>有効にしない場合は専用ファイルの作成も追加の権限要求も行われません。</p>
+      <p>有効にしない場合は専用ファイルの作成も追加の権限要求も行われません。AI連携を無効にしても、Google Drive上に作成済みのファイルは自動的には削除されません。不要になった場合は、Google Drive上の TaskMemo フォルダを削除してください。</p>
       <ul>
         <li><strong>ご自身の Google Drive に専用ファイルを配置</strong>：マイドライブ内の <code>TaskMemo</code> フォルダに、メモ・TODO のスナップショット（<code>taskmemo-memos.json</code>）と、AI からの操作指示を受け取るファイル（<code>taskmemo-inbox.json</code>）が置かれます。</li>
         <li><strong>最小限のアクセス権限</strong>：Google Drive の権限は <code>drive.file</code>（アプリが作成したファイルのみ）を使用するため、他の Drive ファイルにはアクセスできません。</li>
